@@ -35,6 +35,6 @@
 ["check_failure",0,null,"expected exception, but nothing was raised"]
 ["fail",11,null]
 ["start",12,"super in a method with a receiver"]
-["error",12,"[Internal Error] no current callinfo"]
+["pass",12,null]
 ["phase","returned","methods.rb"]
 ["phase","completed","methods.rb"]

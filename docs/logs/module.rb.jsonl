@@ -113,7 +113,7 @@
 ["start",44,"Module#inspect"]
 ["pass",44,null]
 ["start",45,"Issue 1467"]
-["error",45,"[Internal Error] no current callinfo"]
+["pass",45,null]
 ["start",46,"clone Module"]
 ["error",46,"Method not found: undefined method `clone` for Module"]
 ["start",47,"method visibility"]
