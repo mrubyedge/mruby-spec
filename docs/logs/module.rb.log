@@ -83,7 +83,9 @@ cyclic Module#prepend : ERROR: Method not found: undefined method `instance_eval
 Module#prepend each class : ERROR: Module#ancestors must be called on class or module
 Module#prepend no duplication : ERROR: Module#ancestors must be called on class or module
 Module#prepend in superclass : ERROR: Method not found: undefined method `class_eval` for Class
-Module#prepend to frozen class : ERROR: Cannot found name: FrozenError
+Module#prepend to frozen class : 
+  assertion failed:  
+FAIL
 Module#prepend leaves a frozen class frozen : ERROR: Method not found: undefined method `freeze` for Class
 Module#private on a method a prepended module also defines : ERROR: Class#new must be called from class
 Module#to_s : ERROR: Method not found: undefined method `const_set` for Module
@@ -117,9 +119,9 @@ Module#module_function - where a def in the body lands : ERROR: Method not found
 constant lookup: a block given a class to run under keeps its own : ERROR: Method not found: undefined method `class_eval` for Module
 constant definition: a block given a class to run under keeps its own : ERROR: Method not found: undefined method `class_eval` for Module
 constant and class variable lookup: a method written in a block given a class keeps the block's scope : ERROR: Class#new must be called from class
-OK: 6, FAIL: 4, ERROR: 54, WARN: 1, SKIP: 0, STRESS: 0
+OK: 6, FAIL: 5, ERROR: 53, WARN: 1, SKIP: 0, STRESS: 0
 
-thread 'spec_module' (3651) panicked at mrubyedge/tests/mruby_spec/mod.rs:78:5:
+thread 'spec_module' (3855) panicked at mrubyedge/tests/mruby_spec/mod.rs:78:5:
 module.rb: upstream assertions failed
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
 test spec_module ... FAILED
@@ -129,5 +131,5 @@ failures:
 failures:
     spec_module
 
-test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 49 filtered out; finished in 0.01s
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 49 filtered out; finished in 0.03s
 
