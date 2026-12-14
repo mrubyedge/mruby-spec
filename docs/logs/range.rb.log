@@ -25,44 +25,44 @@ Range#include? :
   assertion failed:  
 FAIL
 Range#initialize : 
-  assertion failed:  expected #<Range:0x00007d966c0562f0>, actual #<Range:0x00007d966c0a3ca0>
+  assertion failed:  expected #<Range:0x0000778808056560>, actual #<Range:0x00007788080a3f00>
 ERROR: Method not found: undefined method `exclude_end?` for Range
 Range with a NaN for an end : ERROR: Method not found: undefined method `const_defined?` for Class
 Range#last : ERROR: Method not found: undefined method `last` for Range
 Range#member? : ERROR: Method not found: undefined method `member?` for Range
 Range#to_s : 
-  assertion failed:  expected "0..1", actual "#<Range:0x00007d966c04cd90>"
+  assertion failed:  expected "0..1", actual "#<Range:0x000077880804d000>"
 
-  assertion failed:  expected "0...1", actual "#<Range:0x00007d966c04cd90>"
+  assertion failed:  expected "0...1", actual "#<Range:0x000077880804d000>"
 
-  assertion failed:  expected "a..b", actual "#<Range:0x00007d966c0a3f10>"
+  assertion failed:  expected "a..b", actual "#<Range:0x00007788080a4170>"
 
-  assertion failed:  expected "a...b", actual "#<Range:0x00007d966c0a3e40>"
+  assertion failed:  expected "a...b", actual "#<Range:0x00007788080a40a0>"
 
-  assertion failed:  expected "0..", actual "#<Range:0x00007d966c0a3e40>"
+  assertion failed:  expected "0..", actual "#<Range:0x00007788080a40a0>"
 
-  assertion failed:  expected "0...", actual "#<Range:0x00007d966c0a3e40>"
+  assertion failed:  expected "0...", actual "#<Range:0x00007788080a40a0>"
 
-  assertion failed:  expected "a..", actual "#<Range:0x00007d966c0a45e0>"
+  assertion failed:  expected "a..", actual "#<Range:0x00007788080a4840>"
 
-  assertion failed:  expected "a...", actual "#<Range:0x00007d966c0a3f10>"
+  assertion failed:  expected "a...", actual "#<Range:0x00007788080a4170>"
 FAIL
 Range#inspect : 
-  assertion failed:  expected "0..1", actual "#<Range:0x00007d966c04ca00>"
+  assertion failed:  expected "0..1", actual "#<Range:0x000077880804cc70>"
 
-  assertion failed:  expected "0...1", actual "#<Range:0x00007d966c04ca00>"
+  assertion failed:  expected "0...1", actual "#<Range:0x000077880804cc70>"
 
-  assertion failed:  expected ""a".."b"", actual "#<Range:0x00007d966c0a45e0>"
+  assertion failed:  expected ""a".."b"", actual "#<Range:0x00007788080a4840>"
 
-  assertion failed:  expected ""a"..."b"", actual "#<Range:0x00007d966c0a3e40>"
+  assertion failed:  expected ""a"..."b"", actual "#<Range:0x00007788080a40a0>"
 
-  assertion failed:  expected "0..", actual "#<Range:0x00007d966c0a3e40>"
+  assertion failed:  expected "0..", actual "#<Range:0x00007788080a40a0>"
 
-  assertion failed:  expected "0...", actual "#<Range:0x00007d966c0a3e40>"
+  assertion failed:  expected "0...", actual "#<Range:0x00007788080a40a0>"
 
-  assertion failed:  expected ""a"..", actual "#<Range:0x00007d966c04cd90>"
+  assertion failed:  expected ""a"..", actual "#<Range:0x000077880804d000>"
 
-  assertion failed:  expected ""a"...", actual "#<Range:0x00007d966c0a45e0>"
+  assertion failed:  expected ""a"...", actual "#<Range:0x00007788080a4840>"
 FAIL
 Range#eql? : ERROR: Method not found: undefined method `eql?` for Range
 Range#initialize_copy : 
@@ -76,7 +76,7 @@ FAIL
 symbol GC keeps the symbols a Range holds : ERROR: Cannot found name: GC
 OK: 1, FAIL: 6, ERROR: 15, WARN: 0, SKIP: 0, STRESS: 0
 
-thread 'spec_range' (2686) panicked at mrubyedge/tests/mruby_spec/mod.rs:117:5:
+thread 'spec_range' (2761) panicked at mrubyedge/tests/mruby_spec/mod.rs:117:5:
 range.rb: upstream assertions failed
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
 test spec_range ... FAILED

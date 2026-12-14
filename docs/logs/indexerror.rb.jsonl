@@ -5,6 +5,6 @@
 ["phase","load","indexerror.rb"]
 ["phase","execute","indexerror.rb"]
 ["start",1,"IndexError"]
-["error",1,"Cannot found name: IndexError"]
+["pass",1,null]
 ["phase","returned","indexerror.rb"]
 ["phase","completed","indexerror.rb"]
