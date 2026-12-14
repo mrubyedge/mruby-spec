@@ -1,6 +1,8 @@
 ["phase","compile","helpers.rb"]
+["phase","load","helpers.rb"]
 ["phase","execute","helpers.rb"]
 ["phase","compile","superclass.rb"]
+["phase","load","superclass.rb"]
 ["phase","execute","superclass.rb"]
 ["start",1,"Direct superclass of [:Module, :Object, \"15.2.2.2\"]"]
 ["error",1,"Method not found: undefined method `const_defined?` for Class"]

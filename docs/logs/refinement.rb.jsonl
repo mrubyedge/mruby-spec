@@ -1,6 +1,8 @@
 ["phase","compile","helpers.rb"]
+["phase","load","helpers.rb"]
 ["phase","execute","helpers.rb"]
 ["phase","compile","refinement.rb"]
+["phase","load","refinement.rb"]
 ["phase","execute","refinement.rb"]
 ["start",1,"Refinement"]
 ["error",1,"Method not found: undefined method `const_defined?` for Class"]

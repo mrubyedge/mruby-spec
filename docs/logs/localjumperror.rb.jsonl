@@ -1,6 +1,8 @@
 ["phase","compile","helpers.rb"]
+["phase","load","helpers.rb"]
 ["phase","execute","helpers.rb"]
 ["phase","compile","localjumperror.rb"]
+["phase","load","localjumperror.rb"]
 ["phase","execute","localjumperror.rb"]
 ["start",1,"LocalJumpError"]
 ["pass",1,null]

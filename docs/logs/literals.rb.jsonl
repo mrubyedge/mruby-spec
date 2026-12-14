@@ -1,6 +1,8 @@
 ["phase","compile","helpers.rb"]
+["phase","load","helpers.rb"]
 ["phase","execute","helpers.rb"]
 ["phase","compile","literals.rb"]
+["phase","load","literals.rb"]
 ["phase","execute","literals.rb"]
 ["start",1,"Literals Numerical"]
 ["pass",1,null]

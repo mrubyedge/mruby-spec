@@ -1,2 +1,29 @@
 
 running 1 test
+__FILE__ : OK
+__LINE__ : OK
+super : OK
+super forwards the caller's block from inside a block : ERROR: Class#new must be called from class
+super forwards the keyword arguments at their current values : ERROR: Class#new must be called from class
+super forwards from a scope that has closed : ERROR: Class#new must be called from class
+yield : OK
+yield with keyword arguments : 
+  assertion failed:  expected [{:b=>true}], actual []
+
+  assertion failed:  expected [1, {:b=>true}], actual [1]
+ERROR: [Internal Error] register 18 is not assigned
+break : OK
+next with value from a block : OK
+safe navigation operator-assignment short-circuits on nil : 
+  assertion failed:  
+
+  assertion failed:  
+
+  assertion failed:  
+ERROR: Class#new must be called from class
+a safe navigation call on a written self is made : OK
+local variable or/and-assignment yields its value : OK
+attribute or/and-assignment persists the write in a value context : ERROR: Class#new must be called from class
+redo : 
+thread 'spec_syntax' (2713) has overflowed its stack
+fatal runtime error: stack overflow, aborting

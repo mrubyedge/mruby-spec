@@ -1,6 +1,8 @@
 ["phase","compile","helpers.rb"]
+["phase","load","helpers.rb"]
 ["phase","execute","helpers.rb"]
 ["phase","compile","object.rb"]
+["phase","load","object.rb"]
 ["phase","execute","object.rb"]
 ["start",1,"Object"]
 ["pass",1,null]

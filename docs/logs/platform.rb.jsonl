@@ -1,6 +1,8 @@
 ["phase","compile","helpers.rb"]
+["phase","load","helpers.rb"]
 ["phase","execute","helpers.rb"]
 ["phase","compile","platform.rb"]
+["phase","load","platform.rb"]
 ["phase","execute","platform.rb"]
 ["start",1,"MRUBY_PLATFORM"]
 ["error",1,"Cannot found name: MRUBY_PLATFORM"]

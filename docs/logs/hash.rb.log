@@ -1,8 +1,8 @@
 
 running 1 test
 
-thread 'spec_hash' (3827) panicked at mrubyedge/tests/mruby_spec/mod.rs:52:9:
-hash.rb: error nr NoMethodError("undefined method `alias_method` for Class"); backtrace: []
+thread 'spec_hash' (2626) panicked at mrubyedge/tests/mruby_spec/mod.rs:58:9:
+hash.rb: error nr NoMethodError("undefined method `alias_method` for Class"); backtrace: ["hash.rb:4"]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
 test spec_hash ... FAILED
 

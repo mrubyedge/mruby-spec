@@ -1,6 +1,8 @@
 ["phase","compile","helpers.rb"]
+["phase","load","helpers.rb"]
 ["phase","execute","helpers.rb"]
 ["phase","compile","bs_block.rb"]
+["phase","load","bs_block.rb"]
 ["phase","execute","bs_block.rb"]
 ["start",1,"BS Block 1"]
 ["pass",1,null]

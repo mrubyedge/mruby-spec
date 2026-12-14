@@ -1,6 +1,8 @@
 ["phase","compile","helpers.rb"]
+["phase","load","helpers.rb"]
 ["phase","execute","helpers.rb"]
 ["phase","compile","nil.rb"]
+["phase","load","nil.rb"]
 ["phase","execute","nil.rb"]
 ["start",1,"NilClass"]
 ["pass",1,null]

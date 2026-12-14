@@ -1,6 +1,8 @@
 ["phase","compile","helpers.rb"]
+["phase","load","helpers.rb"]
 ["phase","execute","helpers.rb"]
 ["phase","compile","nomethoderror.rb"]
+["phase","load","nomethoderror.rb"]
 ["phase","execute","nomethoderror.rb"]
 ["start",1,"NoMethodError"]
 ["pass",1,null]

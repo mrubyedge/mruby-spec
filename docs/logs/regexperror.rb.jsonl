@@ -1,6 +1,8 @@
 ["phase","compile","helpers.rb"]
+["phase","load","helpers.rb"]
 ["phase","execute","helpers.rb"]
 ["phase","compile","regexperror.rb"]
+["phase","load","regexperror.rb"]
 ["phase","execute","regexperror.rb"]
 ["phase","returned","regexperror.rb"]
 ["phase","completed","regexperror.rb"]

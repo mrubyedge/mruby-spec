@@ -1,6 +1,8 @@
 ["phase","compile","helpers.rb"]
+["phase","load","helpers.rb"]
 ["phase","execute","helpers.rb"]
 ["phase","compile","comparable.rb"]
+["phase","load","comparable.rb"]
 ["phase","execute","comparable.rb"]
 ["start",1,"Comparable#<"]
 ["error",1,"Cannot found name: Comparable"]
