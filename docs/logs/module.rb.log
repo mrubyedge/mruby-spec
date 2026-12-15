@@ -62,9 +62,9 @@ Module#include : ERROR: Method not found: undefined method `const_get` for Modul
 Module#include? : ERROR: Method not found: undefined method `include?` for Class
 Module#included : ERROR: Method not found: undefined method `const_get` for Module
 Module#initialize : ERROR: Class#new must be called from class
-Module#method_defined? : ERROR: Method not found: undefined method `method_defined?` for Module
-Module#method_defined? reports the methods a listing reports : ERROR: Method not found: undefined method `method_defined?` for Class
-Module#method_defined? with inherit false reports only the module's own methods : ERROR: Method not found: undefined method `method_defined?` for Class
+Module#method_defined? : OK
+Module#method_defined? reports the methods a listing reports : ERROR: Type mismatch
+Module#method_defined? with inherit false reports only the module's own methods : ERROR: Type mismatch
 Module#module_eval : ERROR: Method not found: undefined method `module_eval` for Module
 Module#undef_method : ERROR: Method not found: undefined method `class_eval` for Class
 Module#dup : ERROR: Method not found: undefined method `dup` for Module
@@ -119,9 +119,9 @@ Module#module_function - where a def in the body lands : ERROR: Method not found
 constant lookup: a block given a class to run under keeps its own : ERROR: Method not found: undefined method `class_eval` for Module
 constant definition: a block given a class to run under keeps its own : ERROR: Method not found: undefined method `class_eval` for Module
 constant and class variable lookup: a method written in a block given a class keeps the block's scope : ERROR: Class#new must be called from class
-OK: 6, FAIL: 5, ERROR: 53, WARN: 1, SKIP: 0, STRESS: 0
+OK: 7, FAIL: 5, ERROR: 52, WARN: 1, SKIP: 0, STRESS: 0
 
-thread 'spec_module' (2737) panicked at mrubyedge/tests/mruby_spec/mod.rs:117:5:
+thread 'spec_module' (2462) panicked at mrubyedge/tests/mruby_spec/mod.rs:117:5:
 module.rb: upstream assertions failed
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
 test spec_module ... FAILED

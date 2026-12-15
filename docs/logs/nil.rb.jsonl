@@ -7,7 +7,7 @@
 ["start",1,"NilClass"]
 ["pass",1,null]
 ["start",2,"NilClass"]
-["error",2,"Method not found: undefined method `method_defined?` for Class"]
+["pass",2,null]
 ["start",3,"NilClass#&"]
 ["error",3,"Method not found: undefined method `&` for NilClass"]
 ["start",4,"NilClass#^"]

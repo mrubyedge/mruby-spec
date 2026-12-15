@@ -13,14 +13,14 @@ GC.malloc_threshold - triggers GC on large allocations : ERROR: Cannot found nam
 GC.malloc_threshold - byte pressure advances an incremental cycle : ERROR: Cannot found name: GC
 GC.malloc_threshold - does not mark through stale realloc buffers : ERROR: Cannot found name: GC
 GC.generational_mode= : ERROR: Cannot found name: GC
-OP_GETIDX does not retain its result in the GC arena : ERROR: Method not found: undefined method `method_defined?` for Class
+OP_GETIDX does not retain its result in the GC arena : ERROR: Cannot found name: GC
 OP_GETIDX does not retain a Hash default in the GC arena : ERROR: Cannot found name: GC
-OP_GETIDX0 does not retain a String result in the GC arena : ERROR: Method not found: undefined method `method_defined?` for Class
+OP_GETIDX0 does not retain a String result in the GC arena : ERROR: Cannot found name: GC
 OP_GETIDX0 does not retain a Hash default in the GC arena : ERROR: Cannot found name: GC
 OP_SETIDX does not retain a duplicated Hash key in the GC arena : ERROR: Cannot found name: GC
 OP_ENTER keeps the block alive while it lays out a short argument list : ERROR: [Internal Error] register 23 is not assigned
 OP_ADD does not retain an overflowed Integer in the GC arena : 
-thread 'spec_gc' (2695) panicked at mrubyedge/src/yamrb/optable.rs:2264:75:
+thread 'spec_gc' (2422) panicked at mrubyedge/src/yamrb/optable.rs:2264:75:
 attempt to add with overflow
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
 test spec_gc ... FAILED
