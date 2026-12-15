@@ -20,7 +20,7 @@ OP_GETIDX0 does not retain a Hash default in the GC arena : ERROR: Cannot found 
 OP_SETIDX does not retain a duplicated Hash key in the GC arena : ERROR: Cannot found name: GC
 OP_ENTER keeps the block alive while it lays out a short argument list : ERROR: [Internal Error] register 23 is not assigned
 OP_ADD does not retain an overflowed Integer in the GC arena : 
-thread 'spec_gc' (2363) panicked at mrubyedge/src/yamrb/optable.rs:2264:75:
+thread 'spec_gc' (2430) panicked at mrubyedge/src/yamrb/optable.rs:2283:37:
 attempt to add with overflow
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
 test spec_gc ... FAILED
