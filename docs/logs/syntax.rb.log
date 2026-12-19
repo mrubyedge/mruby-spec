@@ -25,5 +25,5 @@ a safe navigation call on a written self is made : OK
 local variable or/and-assignment yields its value : OK
 attribute or/and-assignment persists the write in a value context : ERROR: Class#new must be called from class
 redo : 
-thread 'spec_syntax' (2644) has overflowed its stack
+thread 'spec_syntax' (2459) has overflowed its stack
 fatal runtime error: stack overflow, aborting
