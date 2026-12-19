@@ -6,7 +6,7 @@ ensure - context - yield and return : OK
 ensure with local ||= preserves return value : OK
 ensure with an op-assign of every kind preserves the return value : ERROR: Class#new must be called from class
 begin with an empty ensure keeps its value in a register of its own : 
-thread 'spec_ensure' (2347) panicked at mrubyedge/src/yamrb/optable.rs:2719:13:
+thread 'spec_ensure' (2521) panicked at mrubyedge/src/yamrb/optable.rs:2722:13:
 internal error: entered unreachable code: arycat supports only array
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
 test spec_ensure ... FAILED
@@ -16,5 +16,5 @@ failures:
 failures:
     spec_ensure
 
-test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 49 filtered out; finished in 0.00s
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 49 filtered out; finished in 0.01s
 
